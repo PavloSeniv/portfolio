@@ -53,7 +53,7 @@
   <img class="photo" src="photo.jpg" alt="Pavlo Seniv">
   <div>
     <h1>PAVLO SENIV</h1>
-    <div class="role">Middle Frontend Engineer — React / React Native / Next.js</div>
+    <div class="role">Frontend Engineer — React / React Native / Next.js</div>
     <div class="contacts">
       <span>Ivano-Frankivsk, Ukraine (EET) · Remote</span>
       <span>+380 68 185 95 41</span>
@@ -83,14 +83,14 @@
       <li><b>Designed the new SPA's core:</b> JWT auth with single-flight token refresh, a reusable backend-driven table framework (TanStack Query/Table), and EN/UK localization on next-intl</li>
       <li><b>Ran a documented security/performance audit:</b> CSP and security headers, removal of a spoofable auth header in the proxy, a forced-logout flow; built a custom Playwright e2e audit harness that walks real CRUD flows and records every 4xx/5xx response and console error</li>
       <li><b>Before the SPA rebuild</b> — primary author of the React codebase during the modernization of the legacy jQuery/Blade UI into React 18 + TypeScript bundles; built the interactive Three.js 2D/3D warehouse map (~10K&nbsp;LOC) and later ported it to the new SPA</li>
-      <li><b>Co-develop the mobile warehouse terminal</b> as one of two core engineers (React 19, Ionic 8, Capacitor 7 — 43&nbsp;routes, 149&nbsp;test files): hardware barcode scanning as the primary input method, OTA releases via Capgo with RSA-signed bundles</li>
+      <li><b>Co-develop the mobile warehouse terminal</b> as one of two core engineers (React 19, Ionic 8, Capacitor 8 — 43&nbsp;routes, 149&nbsp;test files): hardware barcode scanning as the primary input method, OTA releases via Capgo with RSA-signed bundles</li>
       <li><b>Own the frontend toolchain and process end-to-end</b> (ESLint 9, Husky, Conventional Commits, automated release versioning in CI); day-to-day teamwork — code reviews and API-contract alignment with the backend engineers; regularly ship targeted business-logic fixes to the Laravel backend (multi-tenancy scoping, unit-of-measure calculations)</li>
     </ul>
   </div>
 
   <div class="proj">
-    <div class="proj-head"><span class="proj-name">Consolid Tracker — GPS tracking app for a logistics company's drivers</span><span class="dates">Apr 2024 – Apr 2026</span></div>
-    <p class="proj-intro">Cross-platform iOS/Android app used by the drivers of the company's fleet: Expo SDK 54, React Native 0.81, React 19, TypeScript.</p>
+    <div class="proj-head"><span class="proj-name">Consolid Tracker — GPS tracking app for a logistics company's drivers</span><span class="dates">Apr 2024 – Present</span></div>
+    <p class="proj-intro">Cross-platform iOS/Android app used by the drivers of the company's fleet: Expo SDK 57, React Native 0.86, React 19, TypeScript.</p>
     <ul>
       <li><b>Effectively the sole developer from MVP through production</b> over 2&nbsp;years</li>
       <li><b>Engineered an offline-first background geolocation pipeline:</b> GPS sampling every 60&nbsp;s, AsyncStorage buffering through connectivity loss, timestamp deduplication, batched flush on reconnect</li>
@@ -106,6 +106,7 @@
     <ul>
       <li><b>Built the storefront</b> on Next.js 16 App Router, React 19, and TypeScript: 18&nbsp;pages, a BFF layer of API route handlers, ~22.5K&nbsp;LOC</li>
       <li><b>Designed and maintain the Strapi 5 backend</b> (30&nbsp;content types): catalog with per-store stock, orders, promo codes, and integration webhooks</li>
+      <li><b>Built Maryline Studio</b>, a custom Strapi admin plugin for the shop's managers: scheduled promotions on whole categories or collections, with automatic price rollback and new products picked up mid-campaign</li>
       <li><b>Integrated Monobank acquiring end-to-end:</b> invoice creation with an itemized basket, redirect flow, and webhook payment confirmation syncing status to KeyCRM</li>
       <li><b>Implemented real-time stock synchronization:</b> KeyCRM webhook → Strapi REST-cache invalidation → targeted Next.js cache revalidation, replacing interval-based refresh</li>
       <li><b>Automated delivery and CRM:</b> Nova Poshta waybill (TTN) generation (address and branch delivery) and KeyCRM order sync with schedule-based manager auto-assignment</li>
@@ -130,7 +131,7 @@
   <h2>SKILLS</h2>
   <ul class="skill-list">
     <li><span class="skill-label">Frontend:</span> React 18/19, Next.js 16 (App Router, ISR), TypeScript (strict), Tailwind CSS, SCSS/Bootstrap, TanStack Query/Table/Router, Zustand, React Hook Form + Zod, Three.js, next-intl/react-intl</li>
-    <li><span class="skill-label">Mobile:</span> React Native 0.81 / Expo SDK 54 (EAS Build &amp; Update), Ionic 8 / Capacitor 7, OTA (Capgo), background geolocation, barcode scanning, FCM push</li>
+    <li><span class="skill-label">Mobile:</span> React Native 0.86 / Expo SDK 57 (EAS Build &amp; Update), Ionic 8 / Capacitor 8, OTA (Capgo), background geolocation, barcode scanning, FCM push</li>
     <li><span class="skill-label">Backend:</span> Strapi 5, Node.js, PostgreSQL, Redis, REST API design; PHP 8 / Laravel 12 — fluent code reading and targeted fixes</li>
     <li><span class="skill-label">Integrations:</span> Monobank acquiring, Nova Poshta, KeyCRM, Google Maps &amp; Routes API, Telegram bots, Pusher, S3 / DO Spaces, FFmpeg/HLS</li>
     <li><span class="skill-label">DevOps:</span> Vercel, DigitalOcean, Docker / Docker Compose, Nginx, Let’s Encrypt, cron/bash ops, Sentry</li>

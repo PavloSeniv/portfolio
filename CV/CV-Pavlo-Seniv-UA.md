@@ -1,5 +1,5 @@
 # ПАВЛО СЕНІВ
-## Middle Frontend Engineer — React / React Native / Next.js
+## Frontend Engineer — React / React Native / Next.js
 
 Івано-Франківськ, Україна (EET) · Remote · +380 68 185 95 41 · senivpavlo16it@gmail.com
 [linkedin.com/in/pavlo-seniv](https://www.linkedin.com/in/pavlo-seniv) · [github.com/PavloSeniv](https://github.com/PavloSeniv) · [pavloseniv.github.io/portfolio](https://pavloseniv.github.io/portfolio/portfolio/index.html)
@@ -23,11 +23,11 @@ Multi-tenant WMS для інвентаризації, логістики та с
 - **Спроєктував ядро нового SPA:** JWT-автентифікація із single-flight оновленням токена, універсальний backend-driven фреймворк таблиць (TanStack Query/Table), локалізація EN/UK на next-intl
 - **Провів задокументований security/performance-аудит:** CSP і security-заголовки, усунення вразливого до підробки auth-заголовка у проксі, форсований logout-флоу; побудував власний Playwright e2e-аудит, що проходить реальні CRUD-флоу і фіксує кожну 4xx/5xx-відповідь та console-помилку
 - **До переходу на SPA** — основний автор React-кодової бази під час модернізації legacy jQuery/Blade UI на React 18 + TypeScript бандли; побудував інтерактивну 2D/3D-мапу складу на Three.js (~10 тис. рядків) і переніс її в новий SPA
-- **Розвиваю мобільний термінал складу** як один із двох основних розробників (React 19, Ionic 8, Capacitor 7 — 43 маршрути, 149 файлів тестів): апаратне сканування штрихкодів як основний спосіб введення даних, OTA-релізи через Capgo з RSA-підписаними бандлами
+- **Розвиваю мобільний термінал складу** як один із двох основних розробників (React 19, Ionic 8, Capacitor 8 — 43 маршрути, 149 файлів тестів): апаратне сканування штрихкодів як основний спосіб введення даних, OTA-релізи через Capgo з RSA-підписаними бандлами
 - **Повністю відповідаю за frontend-тулчейн і процеси** (ESLint 9, Husky, Conventional Commits, автоматичний релізний версіонінг у CI); щоденна командна робота — код-рев’ю, узгодження API-контрактів із backend-розробниками; у Laravel-бекенді регулярно вношу точкові правки бізнес-логіки (скоупінг multi-tenancy, розрахунки одиниць виміру)
 
-#### Consolid Tracker — GPS-трекінг для водіїв логістичної компанії (квіт. 2024 – квіт. 2026)
-Кросплатформний iOS/Android застосунок, яким користуються водії автопарку компанії: Expo SDK 54, React Native 0.81, React 19, TypeScript.
+#### Consolid Tracker — GPS-трекінг для водіїв логістичної компанії (квіт. 2024 – дотепер)
+Кросплатформний iOS/Android застосунок, яким користуються водії автопарку компанії: Expo SDK 57, React Native 0.86, React 19, TypeScript.
 
 - **Фактично єдиний розробник від MVP до продакшну** впродовж 2 років
 - **Спроєктував offline-first пайплайн фонової геолокації:** GPS-семплінг кожні 60 с, буферизація в AsyncStorage у разі втрати мережі, дедуплікація за часовими мітками, пакетна відправка після відновлення зв’язку
@@ -40,6 +40,7 @@ Multi-tenant WMS для інвентаризації, логістики та с
 
 - **Побудував вітрину** на Next.js 16 App Router, React 19 і TypeScript: 18 сторінок, BFF-шар з API route handlers, ~22,5 тис. рядків
 - **Спроєктував і розвиваю бекенд на Strapi 5** (30 content types): каталог із залишками в розрізі магазинів, замовлення, промокоди, інтеграційні вебхуки
+- **Створив Maryline Studio** — власний плагін адмінки Strapi для менеджерів магазину: акції за розкладом на цілі категорії чи колекції з автоматичним поверненням цін і донабором нових товарів під час кампанії
 - **Інтегрував Monobank-еквайринг end-to-end:** створення інвойсів із деталізованим кошиком, redirect-флоу та вебхук-підтвердження оплати з оновленням статусу в KeyCRM
 - **Реалізував синхронізацію залишків у реальному часі:** вебхук KeyCRM → інвалідація REST-кешу Strapi → точкова ревалідація кешів Next.js — замість оновлення за таймером
 - **Автоматизував доставку і CRM:** генерація ТТН «Нової пошти» (адресна доставка та відділення), синхронізація замовлень у KeyCRM з автопризначенням менеджера за графіком
@@ -61,7 +62,7 @@ Multi-tenant WMS для інвентаризації, логістики та с
 ## НАВИЧКИ
 
 - **Frontend:** React 18/19, Next.js 16 (App Router, ISR), TypeScript (strict), Tailwind CSS, SCSS/Bootstrap, TanStack Query/Table/Router, Zustand, React Hook Form + Zod, Three.js, next-intl/react-intl
-- **Mobile:** React Native 0.81 / Expo SDK 54 (EAS Build & Update), Ionic 8 / Capacitor 7, OTA (Capgo), фонова геолокація, сканування штрихкодів, FCM push
+- **Mobile:** React Native 0.86 / Expo SDK 57 (EAS Build & Update), Ionic 8 / Capacitor 8, OTA (Capgo), фонова геолокація, сканування штрихкодів, FCM push
 - **Backend:** Strapi 5, Node.js, PostgreSQL, Redis, проєктування REST API; PHP 8 / Laravel 12 — впевнене читання коду й точкові правки
 - **Інтеграції:** Monobank-еквайринг, «Нова пошта», KeyCRM, Google Maps & Routes API, Telegram-боти, Pusher, S3 / DO Spaces, FFmpeg/HLS
 - **DevOps:** Vercel, DigitalOcean, Docker / Docker Compose, Nginx, Let’s Encrypt, cron/bash ops, Sentry
