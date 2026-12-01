@@ -29,7 +29,7 @@ Multi-tenant WMS for inventory, logistics, and warehouse operations, used daily 
 #### Consolid Tracker — GPS tracking app for a logistics company's drivers (Apr 2024 – Present)
 Cross-platform iOS/Android app used by the drivers of the company's fleet: Expo SDK 57, React Native 0.86, React 19, TypeScript.
 
-- **Effectively the sole developer from MVP through production** over 2 years
+- **Effectively the sole developer from MVP through production** for over 2.5 years
 - **Engineered an offline-first background geolocation pipeline:** GPS sampling every 60 s, AsyncStorage buffering through connectivity loss, timestamp deduplication, batched flush on reconnect
 - **Integrated Google Routes API v2** (traffic-aware ETA) and custom Haversine geofencing; navigation deep links to Google Maps, Apple Maps, and Waze
 - **Owned the full release pipeline on EAS** with OTA update channels and React Native New Architecture; a custom Expo config plugin cut APK size by ~15–20 MB
